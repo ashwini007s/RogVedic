@@ -1,0 +1,24 @@
+{
+  "name": "rogvedic-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rogvedic Demo - Medical Tourism Search Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "install:all": "npm install && npm --prefix client install && npm --prefix server install",
+    "build": "npm --prefix client run build",
+    "vercel-build": "npm --prefix client install && npm --prefix client run build"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^6.34.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
